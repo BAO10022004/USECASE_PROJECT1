@@ -1,0 +1,136 @@
+<svg viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1000" height="1000" fill="#FAFBFC"/>
+  
+  <!-- Top Actor: Admin -->
+  <g id="top-actor">
+    <circle cx="500" cy="80" r="15" fill="none" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="95" x2="500" y2="130" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="108" x2="480" y2="123" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="108" x2="520" y2="123" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="130" x2="480" y2="155" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="130" x2="520" y2="155" stroke="#4169E1" stroke-width="2"/>
+    <text x="500" y="175" font-family="Arial, sans-serif" font-size="14" fill="#4169E1" text-anchor="middle" font-weight="bold">Admin</text>
+  </g>
+  
+  <!-- System boundary -->
+  <line x1="50" y1="220" x2="950" y2="220" stroke="#4169E1" stroke-width="2"/>
+  
+  <!-- Top row use cases -->
+  <ellipse cx="120" cy="300" rx="70" ry="35" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="120" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xử lý phòng học,</text>
+  <text x="120" y="310" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">phòng kỹ thuật</text>
+  
+  <ellipse cx="230" cy="300" rx="70" ry="35" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="230" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Thống kê,</text>
+  <text x="230" y="310" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">báo cáo nhượng giờ đặt giải</text>
+  
+  <ellipse cx="350" cy="300" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="350" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Thống kê, giải</text>
+  <text x="350" y="308" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">sao đợi</text>
+  
+  <ellipse cx="450" cy="300" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="450" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Thống kê,  nhắc đối</text>
+  <text x="450" y="308" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">sao</text>
+  
+  <ellipse cx="550" cy="300" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="550" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Thống kê chuổi</text>
+  <text x="550" y="308" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">thị của học</text>
+  
+  <ellipse cx="650" cy="300" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="650" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">tuyệt các</text>
+  <text x="650" y="308" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">loại để học</text>
+  
+  <ellipse cx="750" cy="300" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="750" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Tạo đời</text>
+  <text x="750" y="308" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Công/Giảng viên</text>
+  
+  <ellipse cx="850" cy="300" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="850" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Thống kê, thống tin</text>
+  <text x="850" y="308" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">sao</text>
+  
+  <ellipse cx="930" cy="300" rx="60" ry="30" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="930" y="295" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Thao</text>
+  <text x="930" y="308" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">sản</text>
+  
+  <!-- Bottom row use cases (connected to bottom actor) -->
+  <ellipse cx="120" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="120" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Nhập lý sự</text>
+  <text x="120" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">của lớp sao</text>
+  
+  <ellipse cx="210" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="210" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xem giờ</text>
+  <text x="210" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">qua</text>
+  
+  <ellipse cx="300" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="300" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">nhập cải học</text>
+  <text x="300" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">hạng này</text>
+  
+  <ellipse cx="390" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="390" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xử lý lẹ</text>
+  <text x="390" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">sao</text>
+  
+  <ellipse cx="480" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="480" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xử lý cải</text>
+  <text x="480" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">sao số chương</text>
+  
+  <ellipse cx="570" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="570" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xem + cải sao</text>
+  <text x="570" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">số chương</text>
+  
+  <ellipse cx="660" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="660" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xử lý chương</text>
+  <text x="660" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">định dấu</text>
+  
+  <ellipse cx="750" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="750" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xử lý số</text>
+  <text x="750" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">chương</text>
+  
+  <ellipse cx="840" cy="470" rx="65" ry="33" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="840" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Xem lý hạch</text>
+  <text x="840" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">hội để học thống tin</text>
+  
+  <ellipse cx="930" cy="470" rx="60" ry="30" fill="none" stroke="#4169E1" stroke-width="2"/>
+  <text x="930" y="465" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">Thống kế học</text>
+  <text x="930" y="478" font-family="Arial, sans-serif" font-size="10" fill="#4169E1" text-anchor="middle">theo chỗ học</text>
+  
+  <!-- Bottom boundary line -->
+  <line x1="50" y1="550" x2="950" y2="550" stroke="#4169E1" stroke-width="2"/>
+  
+  <!-- Bottom Actor: Admin -->
+  <g id="bottom-actor">
+    <circle cx="500" cy="610" r="15" fill="none" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="625" x2="500" y2="660" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="638" x2="480" y2="653" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="638" x2="520" y2="653" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="660" x2="480" y2="685" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="660" x2="520" y2="685" stroke="#4169E1" stroke-width="2"/>
+    <text x="500" y="705" font-family="Arial, sans-serif" font-size="14" fill="#4169E1" text-anchor="middle" font-weight="bold">Admin</text>
+  </g>
+  
+  <!-- Connections from top actor to top row -->
+  <line x1="500" y1="155" x2="120" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="230" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="350" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="450" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="550" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="650" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="750" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="850" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="155" x2="930" y2="270" stroke="#4169E1" stroke-width="1.5"/>
+  
+  <!-- Connections from bottom actor to bottom row -->
+  <line x1="500" y1="610" x2="120" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="210" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="300" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="390" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="480" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="570" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="660" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="750" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="840" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  <line x1="500" y1="610" x2="930" y2="500" stroke="#4169E1" stroke-width="1.5"/>
+  
+  <!-- Connect text between actors and their respective rows -->
+  <text x="670" y="400" font-family="Arial, sans-serif" font-size="11" fill="#4169E1" font-style="italic">«extends»</text>
+</svg>

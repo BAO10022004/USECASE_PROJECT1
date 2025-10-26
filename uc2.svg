@@ -1,0 +1,151 @@
+<svg viewBox="0 0 1000 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Title -->
+  <text x="200" y="40" font-family="Arial" font-size="14" fill="#4169E1" text-anchor="middle" font-weight="bold">Ôn: Quản lí</text>
+  
+  <!-- Actor at top: Quản lí -->
+  <g id="top-actor">
+    <circle cx="500" cy="80" r="12" fill="none" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="92" x2="500" y2="125" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="105" x2="480" y2="118" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="105" x2="520" y2="118" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="125" x2="480" y2="145" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="125" x2="520" y2="145" stroke="#4169E1" stroke-width="2"/>
+  </g>
+  
+  <!-- System boundary -->
+  <line x1="50" y1="200" x2="950" y2="200" stroke="#4169E1" stroke-width="2"/>
+  <line x1="50" y1="600" x2="950" y2="600" stroke="#4169E1" stroke-width="2"/>
+  
+  <!-- Top row of use cases -->
+  <ellipse cx="120" cy="280" rx="60" ry="35" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="120" y="275" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Duyệt đang</text>
+  <text x="120" y="288" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">nhập</text>
+  
+  <ellipse cx="220" cy="280" rx="60" ry="35" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="220" y="275" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Xem</text>
+  <text x="220" y="288" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">TK user</text>
+  
+  <ellipse cx="320" cy="280" rx="60" ry="35" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="320" y="285" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Khóa G</text>
+  
+  <ellipse cx="420" cy="280" rx="60" ry="35" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="420" y="275" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Xem TK</text>
+  <text x="420" y="288" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Học</text>
+  
+  <ellipse cx="520" cy="280" rx="60" ry="35" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="520" y="275" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Thuyết lý không</text>
+  <text x="520" y="288" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">căn</text>
+  
+  <ellipse cx="620" cy="280" rx="60" ry="35" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="620" y="275" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Xem khóa về</text>
+  <text x="620" y="288" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">chính điều</text>
+  
+  <ellipse cx="720" cy="280" rx="60" ry="35" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="720" y="275" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Thuyệt</text>
+  <text x="720" y="288" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">TK công</text>
+  
+  <!-- Second row -->
+  <ellipse cx="120" cy="380" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="120" y="375" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Duyệt GG</text>
+  <text x="120" y="388" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">lớp</text>
+  
+  <ellipse cx="200" cy="380" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="200" y="375" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Duyệt</text>
+  <text x="200" y="388" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">TK</text>
+  
+  <ellipse cx="280" cy="380" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="280" y="375" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Chế họ bổ</text>
+  <text x="280" y="388" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">report</text>
+  
+  <!-- Third row -->
+  <ellipse cx="120" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="120" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Duyệt</text>
+  <text x="120" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">HS, TK</text>
+  
+  <ellipse cx="200" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="200" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Duyệt môn</text>
+  <text x="200" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">học</text>
+  
+  <ellipse cx="280" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="280" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Nhắc xoát</text>
+  
+  <ellipse cx="360" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="360" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Giám sát để</text>
+  <text x="360" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">quý tất</text>
+  
+  <ellipse cx="450" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="450" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Xem dạn</text>
+  <text x="450" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">xoán nhắn</text>
+  
+  <ellipse cx="540" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="540" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Chuên động</text>
+  <text x="540" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">báo cáo</text>
+  
+  <ellipse cx="630" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="630" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Ôchng</text>
+  <text x="630" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">xe nhẫn</text>
+  
+  <ellipse cx="720" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="720" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Côn nhập học</text>
+  <text x="720" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">giamg</text>
+  
+  <ellipse cx="810" cy="480" rx="55" ry="32" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="810" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Lước liệu</text>
+  <text x="810" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">báo cáo</text>
+  
+  <ellipse cx="890" cy="480" rx="50" ry="30" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="890" y="475" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Lược</text>
+  <text x="890" y="488" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">khớ KD</text>
+  
+  <ellipse cx="870" cy="380" rx="50" ry="30" fill="none" stroke="#4169E1" stroke-width="1.5"/>
+  <text x="870" y="375" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">Xem</text>
+  <text x="870" y="388" font-family="Arial" font-size="10" fill="#4169E1" text-anchor="middle">khó học</text>
+  
+  <!-- Lines from top actor to use cases -->
+  <line x1="500" y1="145" x2="120" y2="250" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="220" y2="250" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="320" y2="250" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="420" y2="250" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="520" y2="250" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="620" y2="250" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="720" y2="250" stroke="#4169E1" stroke-width="1"/>
+  
+  <line x1="500" y1="145" x2="120" y2="350" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="200" y2="350" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="280" y2="350" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="870" y2="350" stroke="#4169E1" stroke-width="1"/>
+  
+  <line x1="500" y1="145" x2="120" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="200" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="280" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="360" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="450" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="540" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="630" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="720" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="810" y2="450" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="145" x2="890" y2="450" stroke="#4169E1" stroke-width="1"/>
+  
+  <!-- Actor at bottom: Học -->
+  <g id="bottom-actor">
+    <circle cx="500" cy="670" r="12" fill="none" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="682" x2="500" y2="715" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="695" x2="480" y2="708" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="695" x2="520" y2="708" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="715" x2="480" y2="735" stroke="#4169E1" stroke-width="2"/>
+    <line x1="500" y1="715" x2="520" y2="735" stroke="#4169E1" stroke-width="2"/>
+    <text x="500" y="755" font-family="Arial" font-size="12" fill="#4169E1" text-anchor="middle">Ôn: Học</text>
+  </g>
+  
+  <!-- Lines from bottom actor to use cases -->
+  <line x1="500" y1="670" x2="120" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="200" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="280" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="360" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="450" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="540" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="630" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="720" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="810" y2="510" stroke="#4169E1" stroke-width="1"/>
+  <line x1="500" y1="670" x2="890" y2="510" stroke="#4169E1" stroke-width="1"/>
+</svg>
